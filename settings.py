@@ -31,7 +31,7 @@ PAYMENTS_LOADER = 'ErrenteriaPaymentsLoader'
 # PAYMENTS_YEAR_RANGE = False
 
 # Show Tax Receipt section in menu & home options. Default: False.
-# SHOW_TAX_RECEIPT = True
+SHOW_TAX_RECEIPT = True
 
 # Show Counties & Towns links in Policies section in menu & home options. Default: False.
 # SHOW_COUNTIES_AND_TOWNS = True
@@ -89,11 +89,11 @@ LANGUAGES = (
 
 # Facebook Aplication ID used in social_sharing temaplate. Default: ''
 # In order to get the ID create an app in https://developers.facebook.com/
-FACEBOOK_ID = ''
+FACEBOOK_ID = '2218293895093287'
 
 # Google Analytics ID. Default: ''
 # In order to get the ID create a Google Analytics Acount in https://analytics.google.com/analytics/web/
-ANALYTICS_ID = ''
+ANALYTICS_ID = 'UA-28946840-48'
 
 # Setup Data Source Budget link
 DATA_SOURCE_BUDGET = 'http://errenteria.eus/eu/html/3/7379.shtml'
@@ -138,7 +138,7 @@ FEATURED_PROGRAMMES = ['1621', '1710', '3380', '2410', '3110']
 # ----------------------
 
 # Use new Sankey visualization or the old one. Default: False
-# OVERVIEW_USE_NEW_VIS = True
+OVERVIEW_USE_NEW_VIS = True
 
 OVERVIEW_INCOME_NODES = [
                           {
