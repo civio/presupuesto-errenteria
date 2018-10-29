@@ -1,2 +1,1 @@
 from errenteria_budget_loader import ErrenteriaBudgetLoader
-from errenteria_payments_loader import ErrenteriaPaymentsLoader
