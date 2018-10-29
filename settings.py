@@ -21,13 +21,13 @@ PAYMENTS_LOADER = 'ErrenteriaPaymentsLoader'
 # Show Payments section in menu & home options. Default: False.
 # SHOW_PAYMENTS = True
 
-# Configure 'by area' payment breakdown. Default: ['area', 'payee', 'description']
-# PAYMENTS_BREAKDOWN_BY_AREA = ['area', 'payee', 'description']
+# Configure 'by area' payment breakdown. Default: ['area', 'payee', 'description']
+# PAYMENTS_BREAKDOWN_BY_AREA = ['area', 'payee', 'description']
 
-# Configure 'by payee' payment breakdown. Default: ['payee', 'area', 'description']
-# PAYMENTS_BREAKDOWN_BY_PAYEE = ['payee', 'area', 'description']
+# Configure 'by payee' payment breakdown. Default: ['payee', 'area', 'description']
+# PAYMENTS_BREAKDOWN_BY_PAYEE = ['payee', 'area', 'description']
 
-# Define if payments year slider is a range (True) or a single year (False). Default: True
+# Define if payments year slider is a range (True) or a single year (False). Default: True
 # PAYMENTS_YEAR_RANGE = False
 
 # Show Tax Receipt section in menu & home options. Default: False.
@@ -61,7 +61,7 @@ PAYMENTS_LOADER = 'ErrenteriaPaymentsLoader'
 # SHOW_FUNDING_TAB = True
 
 # Show breadcrumbs in policies. Default: False.
-# SHOW_BREADCRUMBS = True
+# SHOW_BREADCRUMBS = True
 
 # Show an extra column with actual revenues/expenses. Default: True.
 # Warning: the execution data still gets shown in the summary chart and in downloads.
@@ -88,33 +88,33 @@ LANGUAGES = (
 )
 
 # Facebook Aplication ID used in social_sharing temaplate. Default: ''
-# In order to get the ID create an app in https://developers.facebook.com/
-FACEBOOK_ID             = ''
+# In order to get the ID create an app in https://developers.facebook.com/
+FACEBOOK_ID = ''
 
 # Google Analytics ID. Default: ''
-# In order to get the ID create a Google Analytics Acount in https://analytics.google.com/analytics/web/
-ANALYTICS_ID            = ''
+# In order to get the ID create a Google Analytics Acount in https://analytics.google.com/analytics/web/
+ANALYTICS_ID = ''
 
 # Setup Data Source Budget link
-DATA_SOURCE_BUDGET      = ''
+DATA_SOURCE_BUDGET = 'http://errenteria.eus/eu/html/3/7379.shtml'
 
 # Setup Data Source Population link
-DATA_SOURCE_POPULATION  = ''
+DATA_SOURCE_POPULATION = ''
 
 # Setup Data Source Inflation link
-DATA_SOURCE_INFLATION   = ''
+DATA_SOURCE_INFLATION = ''
 
 # Setup Main Entity Web Url
-MAIN_ENTITY_WEB_URL     = ''
+MAIN_ENTITY_WEB_URL = 'http://errenteria.eus/eu/html/'
 
 # Setup Main Entity Legal Url (if empty we hide the link)
-MAIN_ENTITY_LEGAL_URL   = ''
+MAIN_ENTITY_LEGAL_URL = 'http://www.errenteria.eus/eu/html/piePagina/avisoLegal.shtml'
 
 # Setup Main Entity Legal Url (if empty we hide the link)
-MAIN_ENTITY_PRIVACY_URL = ''
+MAIN_ENTITY_PRIVACY_URL = 'http://www.errenteria.eus/eu/html/piePagina/proteccionDatos.shtml'
 
 # External URL for Cookies Policy (if empty we use out template page/cookies.html)
-COOKIES_URL             = ''
+COOKIES_URL = ''
 
 # We can define additional URLs applicable only to the theme. These will get added
 # to the project URL patterns list.
@@ -175,19 +175,19 @@ OVERVIEW_EXPENSE_NODES = ['16', '13', '92', '15', '33', '23', '34', '17', '32']
 # OVERVIEW_NODE_PADDING = 2
 
 # Overview node minimum height to show labels. Default: 16 (Optional)
-# OVERVIEW_LABELS_MIN_SIZE = 16
+# OVERVIEW_LABELS_MIN_SIZE = 16
 
 # Overview node labels minimum font size. Default: 11 (Optional)
 # OVERVIEW_LABELS_FONT_SIZE_MIN = 11
 
 # Overview node labels maximum font size. Default: 11 (Optional)
-# OVERVIEW_LABELS_FONT_SIZE_MAX = 38
+# OVERVIEW_LABELS_FONT_SIZE_MAX = 38
 
 # Nodes ordered by amount by default. If set to True keeps the order defined in nodes array. Default: False (Optional)
 # OVERVIEW_FORCE_ORDER = False
 
 # Adjust inflation in amounts in Overview page. Default: True => OBSOLETE. NOT USED IN CODE, SHOULD REMOVE FROM THEMES.
-# ADJUST_INFLATION_IN_OVERVIEW = False
+# ADJUST_INFLATION_IN_OVERVIEW = False
 
 # Show Subtotals panel in Overview. Default: False
 # SHOW_OVERVIEW_SUBTOTALS = True
@@ -200,7 +200,7 @@ OVERVIEW_EXPENSE_NODES = ['16', '13', '92', '15', '33', '23', '34', '17', '32']
 # ----------------------
 
 # Treemaps minimum height or width to show labels. Default: 30 (Optional)
-# TREEMAP_LABELS_MIN_SIZE = 30
+# TREEMAP_LABELS_MIN_SIZE = 30
 
 # Treemap minimum font size. Default: 11 (Optional)
 # TREEMAP_LABELS_FONT_SIZE_MIN = 11
@@ -209,7 +209,7 @@ OVERVIEW_EXPENSE_NODES = ['16', '13', '92', '15', '33', '23', '34', '17', '32']
 # TREEMAP_GLOBAL_MAX_VALUE = False
 
 # Allow overriding of default treemap color scheme
-# COLOR_SCALE = ['#1f77b4', '#ff7f0e', '#2ca02c', '#d62728', '#9467bd', '#8c564b', '#e377c2', '#e7969c', '#bcbd22', '#17becf']
+# COLOR_SCALE = ['#1f77b4', '#ff7f0e', '#2ca02c', '#d62728', '#9467bd', '#8c564b', '#e377c2', '#e7969c', '#bcbd22', '#17becf']
 
 # How many levels to show in the global institutional treemap? Default: 1.
-# INSTITUTIONAL_MAX_LEVELS = 2
+# INSTITUTIONAL_MAX_LEVELS = 2
