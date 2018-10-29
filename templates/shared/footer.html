@@ -11,18 +11,18 @@
     <ul class="footer-menu">
       <!-- Link a la Web del Ayuntamiento -->
       <li>
-        <a href="{% if LANGUAGE_CODE == 'eu' %}{{ main_entity_web_url }}{% else %}{{ re.sub(r'/eu/', '/es/', main_entity_web_url) }}{% endif %}" target="_blank">{{ _('Gobierno de Aragón') }}</a>
+        <a href="{% if LANGUAGE_CODE == 'eu' %}{{ main_entity_web_url }}{% else %}{{ main_entity_web_url | replace('/eu/', '/es/') }}{% endif %}" target="_blank">{{ _('Gobierno de Aragón') }}</a>
       </li>
       <!-- Link al Aviso Legal del Ayuntamiento -->
       {% if main_entity_legal_url %}
       <li>
-        <a href="{% if LANGUAGE_CODE == 'eu' %}{{ main_entity_legal_url }}{% else %}{{ re.sub(r'/eu/', '/es/', main_entity_legal_url) }}{% endif %}" target="_blank">{{ _('Aviso Legal') }}</a>
+        <a href="{% if LANGUAGE_CODE == 'eu' %}{{ main_entity_legal_url }}{% else %}{{ main_entity_legal_url | replace('/eu/', '/es/') }}{% endif %}" target="_blank">{{ _('Aviso Legal') }}</a>
       </li>
       {% endif %}
       <!-- Link a la Política de Privacidad del Ayuntamiento -->
       {% if main_entity_privacy_url %}
       <li>
-        <a href="{% if LANGUAGE_CODE == 'eu' %}{{ main_entity_privacy_url }}{% else %}{{ re.sub(r'/eu/', '/es/', main_entity_privacy_url) }}{% endif %}" target="_blank">{{ _('Política de Privacidad') }}</a>
+        <a href="{% if LANGUAGE_CODE == 'eu' %}{{ main_entity_privacy_url }}{% else %}{{ main_entity_privacy_url | replace('/eu/', '/es/') }}{% endif %}" target="_blank">{{ _('Política de Privacidad') }}</a>
       </li>
       {% endif %}
     </ul>
