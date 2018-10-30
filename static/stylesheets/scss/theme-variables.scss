@@ -12,9 +12,9 @@ $gray-lightest:         lighten($gray-base, 96%) !default;
 
 $text-color:            #414141;
 
-$brand-primary:         #2C507F; // #d32e12;
-$brand-secondary:       #FCC62F;
-$brand-terciary:        mix( #02A6C4, white, 50% );
+$brand-primary:         darken( #69CC95, 5% ); // #d32e12;
+$brand-secondary:       lighten( #E0AA40, 15% );
+$brand-terciary:        darken( #EFEFEF, 5% );
 
 $link-color:            $brand-primary;
 $link-hover-color:      $link-color;
@@ -83,8 +83,8 @@ $footer-bg: $brand-primary;
 // Page Header
 // --------------
 
-$page-header-bg:            mix( $brand-secondary, white, 8% );
-$page-header-border-color:  mix( $brand-secondary, white, 70% );
+$page-header-bg:            lighten( $brand-terciary, 6% ); //mix( $brand-secondary, white, 8% );
+$page-header-border-color:  $brand-primary; // mix( $brand-secondary, white, 70% );
 
 
 // Panels
@@ -155,11 +155,11 @@ $modal-backdrop-opacity:      .75;
 // Pagination
 // --------------
 
-$pagination-color:                     $brand-primary;
-$pagination-hover-color:               $brand-primary;
+$pagination-color:                     $brand-secondary;
+$pagination-hover-color:               $brand-secondary;
 
-$pagination-active-bg:                 $brand-primary;
-$pagination-active-border:             $brand-primary;
+$pagination-active-bg:                 $brand-secondary;
+$pagination-active-border:             $brand-secondary;
 
 
 // Search Form
@@ -171,7 +171,7 @@ $search-form-bg: $brand-terciary;
 // Budget Stream
 // --------------
 
-$budget-stream-color: darken( $brand-terciary, 10% );
+$budget-stream-color: darken( $brand-secondary, 10% );
 
 
 // Year Slider
@@ -184,11 +184,11 @@ $slider-color:  $brand-primary;
 // Data Sources
 // --------------
 
-$data-sources-color: $brand-terciary;
+$data-sources-color: $brand-secondary;
 
 
 // Sankey Viz
 // --------------
 
-$sankey-income-color:   $brand-primary;
-$sankey-expense-color:  complement($sankey-income-color);
+$sankey-income-color:   darken( $brand-primary, 8% );
+$sankey-expense-color:  darken( $brand-secondary, 24% );
