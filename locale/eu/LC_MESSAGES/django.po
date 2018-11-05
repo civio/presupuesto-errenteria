@@ -66,3 +66,97 @@ msgstr "Inflazioarekin eguneratutako kopuruak, %sko urtarrilaren 1eko datarekin.
 #: templates/shared/data_sources.html:15
 msgid "El ajuste de la inflación se realiza a <strong>1 de enero de %s</strong>."
 msgstr "Inflazioaren araberako doikuntza <strong>%sko urtarrilaren 1eko datarekin egiten da</strong>."
+
+#: templates/tax_receipt/tax_receipt_form.html:
+msgid "IBI"
+msgstr "OHZ"
+
+msgid "Valor catastral de la vivienda"
+msgstr "Etxebizitzako balio katastrala"
+
+msgid "Introduce el valor catastral de la vivienda"
+msgstr "Balio katastrala sartzen du etxebizitzatik"
+
+msgid "Bonificaciones"
+msgstr "Hobariak"
+
+msgid "Ninguna"
+msgstr "Bat ere ez"
+
+msgid "Familia numerosa hasta 5 hijos"
+msgstr "5 seme-alaba dituzten familientzat"
+
+msgid "Familia numerosa de 6 o más hijos"
+msgstr "6 seme-alaba edo gehiago dituztenentzat"
+
+msgid "Sistemas para el aprovechamiento de la energía del sol"
+msgstr "Eguzkiaren energiako ustiapenarentzat sistemak"
+
+msgid "IVTM"
+msgstr "TMIZ"
+
+msgid "Ciclomotores"
+msgstr "Ziklomotorrak"
+
+msgid "Motocicletas hasta 125 cc"
+msgstr "125 cc-tik beherako motorrak"
+
+msgid "Motocicletas entre 125 cc y 250 cc"
+msgstr "125 eta 250 cc bitarteko motorrak"
+
+msgid "Motocicletas entre 250 cc y 500 cc"
+msgstr "250 eta 500 cc bitarteko motorrak"
+
+msgid "Motocicletas entre 500 cc y 1000 cc"
+msgstr "500 eta 1.000 cc bitarteko motorrak"
+
+msgid "Motocicletas de más de 1000 cc"
+msgstr "1.000 cc-tik goragoko motorrak"
+
+msgid "Turismo de menos de 9 caballos fiscales"
+msgstr "9 zerga-zaldi baino gutxiago dutenak turismoa"
+
+msgid "Turismo de 9 hasta 11,99 caballos fiscales"
+msgstr "9 eta 11'99 zerga-zaldi bitartekoak turismoa"
+
+msgid "Turismo de 12 hasta 13,99 caballos fiscales"
+msgstr "12 eta 13'99 zerga-zaldi bitartekoak turismoa"
+
+msgid "Turismo de 14 hasta 15,99 caballos fiscales"
+msgstr "14 eta 15'99 zerga-zaldi bitartekoak turismoa"
+
+msgid "Turismo de 16 hasta 19,99 caballos fiscales"
+msgstr "16 eta 19'99 zerga-zaldi bitartekoak turismoa"
+
+msgid "Turismo de 20 caballos fiscales en adelante"
+msgstr "20 zerga-zalditik gorakoak turismoa"
+
+msgid "Exención por discapacidad"
+msgstr "Desgaitasunagatik salbuespena"
+
+msgid "Vehículos históricos"
+msgstr "Historikoak ibilgailuak"
+
+msgid "Vehículos eléctricos, híbridos o a gas"
+msgstr "Elektrikoa, hibridoa eta gasoa ibilgailuak"
+
+msgid "Vehículos de más de 25 años"
+msgstr "25 urtez sobera ibilgailuak"
+
+msgid "Basuras"
+msgstr "Zaborrak"
+
+msgid "¿Abonas la tasa de basuras de tu vivienda?"
+msgstr "Ordaintzen duzu zaborretako zure etxebizitzako tasa?"
+
+msgid "Sí"
+msgstr "Bai"
+
+msgid "Vados"
+msgstr "Ibilgailuen sarrera"
+
+msgid "Sí, de 3 metros"
+msgstr "Bai, 3m-ren"
+
+msgid "Sí, de 5 metros"
+msgstr "Bai, 5m-ren"
