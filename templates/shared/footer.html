@@ -1,9 +1,7 @@
 <footer class="main-footer">
   <div class="container">
     <p class="credit-aragon">
-      <span>{{ _('Un proyecto de') }}</span>
-      <a href="https://civio.es" class="link-civio" target="_blank">Civio</a>
-      <span>&nbsp;{{ _('basado en el código de') }} </span>
+      <span>{{ _('Un proyecto basado en el código de') }} </span>
       <a href="http://opendata.aragon.es" class="link-aragon" target="_blank">Open Data Aragón </a>
     </p>
   </div>
@@ -25,6 +23,9 @@
         <a href="{% if LANGUAGE_CODE == 'eu' %}{{ main_entity_privacy_url }}{% else %}{{ main_entity_privacy_url | replace('/eu/', '/es/') }}{% endif %}" target="_blank">{{ _('Política de Privacidad') }}</a>
       </li>
       {% endif %}
+      <li>
+        <a href="https://civio.es" target="_blank">{{ _('Empresa desarrolladora') }}</a>
+      </li>
     </ul>
   </div>
 </footer>

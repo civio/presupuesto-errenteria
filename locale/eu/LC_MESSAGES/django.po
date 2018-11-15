@@ -160,3 +160,10 @@ msgstr "Bai, 3m-ren"
 
 msgid "Sí, de 5 metros"
 msgstr "Bai, 5m-ren"
+
+#: templates/shared/footer.html:
+msgid "Un proyecto basado en el código de"
+msgstr "Oinarri-kodea:"
+
+msgid "Empresa desarrolladora"
+msgstr "Enpresa egilea"
