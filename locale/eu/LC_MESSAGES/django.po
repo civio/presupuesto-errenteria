@@ -167,3 +167,6 @@ msgstr "Oinarri-kodea:"
 
 msgid "Empresa desarrolladora"
 msgstr "Enpresa egilea"
+
+msgid "Nombre: CIVIO\nWeb: www.civio.es\nTeléfono: 911 72 79 72"
+msgstr "Izena: CIVIO\nWeb: www.civio.es\nTelefonoa: 911 72 79 72"
