@@ -3,13 +3,11 @@ from budget_app.loaders import SimpleBudgetLoader
 
 
 expenses_mapping = {
-    'default': {'ic_code': 4, 'fc_code': 3, 'full_ec_code': 0, 'description': 1, 'forecast_amount': 8, 'actual_amount': 9},
-    '2015': {'ic_code': 4, 'fc_code': 3, 'full_ec_code': 1, 'description': 2, 'forecast_amount': 8, 'actual_amount': 9},
+    'default': {'ic_code': 3, 'fc_code': 4, 'full_ec_code': 0, 'description': 1, 'forecast_amount': 6, 'actual_amount': 7},
 }
 
 income_mapping = {
-    'default': {'ic_code': 4, 'full_ec_code': 0, 'description': 1, 'forecast_amount': 8, 'actual_amount': 11},
-    '2015': {'ic_code': 4, 'full_ec_code': 1, 'description': 2, 'forecast_amount': 8, 'actual_amount': 11},
+    'default': {'ic_code': 3, 'full_ec_code': 0, 'description': 1, 'forecast_amount': 6, 'actual_amount': 7},
 }
 
 programme_mapping = {
