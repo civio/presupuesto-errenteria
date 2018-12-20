@@ -25,10 +25,6 @@ msgstr "Errenteriako Udala aurrekontuak"
 msgid "Información presupuestaria del Gobierno de Aragón"
 msgstr "Errenteriako Udalaren aurrekontuei buruzko informazioa"
 
-#: templates/budgets/budgets_intro.html:16
-msgid "El dinero recaudado localmente se complementa con las transferencias de la Administración General del Estado y del Gobierno de Aragón, que son los encargados de recaudar otros ingresos como el IVA y el IRPF"
-msgstr "Udalerriek zergen bidez bildutako dirua osatzeko, Gipuzkoako Foru Aldundiaren transferentziak jasotzen dituzte, haiek arduratzen baitira beste zerga batzuk biltzeaz, hala nola, BEZ eta PFEZ"
-
 #: templates/budgets/index.html:17
 msgid "Ingresos y gastos en el Gobierno de Aragón"
 msgstr "Errenteriako Udalaren diru-sarrerak eta gastuak"
@@ -54,10 +50,6 @@ msgstr "Guztira, <strong id=\"tax-amount-paid\"></strong>(e)ko ekarpena egiten d
 #: templates/welcome/index.html:12
 msgid "¿Cómo y en qué gasta el Gobierno de Aragón?"
 msgstr "Nola eta zertan gastatzen du dirua Errenteriako Udalak?"
-
-#: templates/welcome/index.html:42
-msgid "Para que tengas una idea general de los ingresos y gastos del Gobierno de Aragón"
-msgstr "Errenteriako Udalaren diru-sarreren eta gastuen ideia orokor bat izan dezazun"
 
 #: templates/budgets/budgets_totals.html:51
 msgid "Cantidades actualizadas con la inflación a fecha 1 de enero de %s."
@@ -170,3 +162,55 @@ msgstr "Enpresa egilea"
 
 msgid "Nombre: CIVIO\nWeb: www.civio.es\nTeléfono: 911 72 79 72"
 msgstr "Izena: CIVIO\nWeb: www.civio.es\nTelefonoa: 911 72 79 72"
+
+#: templates/welcome/index_options.html:8
+msgid "La visión global"
+msgstr "Ikuspegi globala<br/><br/>"
+
+#: templates/welcome/index_options.html:9
+msgid "Para que tengas una idea general de los ingresos y gastos del Gobierno de Aragón."
+msgstr "Errenteriako Udalaren diru-sarreren eta gastuen ideia orokor bat izan dezazun."
+
+#: templates/welcome/index_options.html:18
+msgid "Las políticas concretas"
+msgstr "Politika zehatzak<br/><br/>"
+
+#: templates/welcome/index_options.html:26
+msgid "Educación, protección y bienestar social, cultura... ¿Qué área te interesa?"
+msgstr "Hezkuntza, gizarte-babesa eta ongizatea, kultura... zein alor interesatzen zaizu?"
+
+#: templates/welcome/index_options.html:37
+msgid "Los pagos e inversiones"
+msgstr "Ordainketak eta inbertsioak"
+
+#: templates/welcome/index_options.html:38
+msgid "Te mostramos en detalle todas las facturas y pagos efectuados por el Ayuntamiento."
+msgstr "Udalak egindako faktura eta ordainketa guztien xehetasunak zure eskura jartzen ditugu."
+
+#: templates/welcome/index_options.html:49
+msgid "El ¿y qué aporto yo?"
+msgstr "Eta zein da nire ekarpena?"
+
+#: templates/welcome/index_options.html:50
+msgid "Te contamos en qué se invierte el dinero que recaudamos de tus impuestos."
+msgstr "Zure zergetatik bildutako dirua zertan inbertitzen den azaltzen dizugu."
+
+#: templates/welcome/index_options.html:61
+msgid "Las inversiones por distritos"
+msgstr "Barruti inbertsioak"
+
+#: templates/welcome/index_options.html:62
+msgid "Conoce el detalle de lo que se invierte en cada uno."
+msgstr "Norbera inbertitzen duen xehetasuna ezagutzen du."
+
+#: templates/budgets/budgets_intro.html:10
+msgid "Se realiza a través de impuestos directos -como el impuesto de bienes inmuebles (IBI) o el de vehículos de tracción mecánica (IVTM)- y de tasas -como la de recogida de basura."
+msgstr "Zuzeneko zergen bidez (adibidez, ondasun higiezinen gaineko zerga edo trakzio mekanikoko ibilgailuen gaineko zerga) eta tasen bidez egiten da (adibidez, zaborrarena).<br/><br/>"
+
+#: templates/budgets/budgets_intro.html:16
+msgid "El dinero recaudado localmente se complementa con las transferencias de la Administración General del Estado y del Gobierno de Aragón, que son los encargados de recaudar otros ingresos como el IVA y el IRPF."
+msgstr "Udalerriek zergen bidez bildutako dirua osatzeko, Gipuzkoako Foru Aldundiaren transferentziak jasotzen dituzte, haiek arduratzen baitira beste zerga batzuk biltzeaz, hala nola, BEZ eta PFEZ."
+
+#: templates/budgets/budgets_intro.html:22
+msgid "El ayuntamiento utiliza el dinero recaudado, junto con otras fuentes de financiación como la deuda, para mantener los servicios públicos y la infraestructura de la ciudad."
+msgstr "Udalak zerbitzu publikoak bermatzeko eta hiriko azpiegiturak mantentzeko erabiltzen du bildutako dirua, zorra eta beste finantzaketa-iturri batzuekin batera.<br/><br/>"
