@@ -1,5 +1,57 @@
 <footer class="main-footer">
-  <div class="container">
+  <div class="container footer-custom">
+    <div class="row">
+      <div class="col-sm-4">
+        <h4>{{ _('Comunicación municipal') }}</h4>
+        <ul>
+          {% if LANGUAGE_CODE == 'eu' %}
+          <li><a href="http://gardentasuna.errenteria.eus/">Gardentasuna</a></li>
+          <li><a href="http://herribizia.errenteria.eus/">Herribizia</a></li>
+          <li><a href="http://kultura.errenteria.eus/">Kultura kreaktiboa</a></li>
+          <li><a href="http://ingurumena.errenteria.eus/index.php/eu">Ingurumena</a></li>
+          <li><a href="http://gazteria.errenteria.eus">Gazteria</a></li>
+          <li><a href="http://kirolak.errenteria.net/eu/html/index.shtml">Kirolak</a></li>
+          <li><a href="http://euskaltegia.errenteria.eus/">Udal Euskaltegia</a></li>
+          <li><a href="http://musikal.errenteria.eus/">Errenteria Musikal</a></li>
+          {% else %}
+          <li><a href="http://gardentasuna.errenteria.eus/es/">Transparencia</a></li>
+          <li><a href="http://herribizia.errenteria.eus/es/">Herribizia</a></li>
+          <li><a href="http://kultura.errenteria.eus/es/">Kultura kreaktiboa</a></li>
+          <li><a href="http://ingurumena.errenteria.eus/index.php/es/">Medioambiente</a></li>
+          <li><a href="http://gazteria.errenteria.eus/es/">Juventud</a></li>
+          <li><a href="http://kirolak.errenteria.net/es/html/">Deportes</a></li>
+          <li><a href="http://euskaltegia.errenteria.eus/es/">Udal Euskaltegia</a></li>
+          <li><a href="http://musikal.errenteria.eus/es/">Errenteria Musikal</a></li>
+          {% endif %}
+        </ul>
+      </div>
+      <div class="col-sm-4">
+        <h4>{{ _('Redes Sociales') }}</h4>
+        <ul>
+          <li><a href="https://twitter.com/errenteriaudala">{{ _('Ayuntamiento') }}</a></li>
+          <li><a href="https://twitter.com/HerriBizia">Herribizia</a></li>
+          <li><a href="https://www.facebook.com/herribizia/">Herribizia</a></li>
+          <li><a href="https://www.flickr.com/photos/herribizia/albums">Herribizia</a></li>
+          <li><a href="https://www.youtube.com/user/HerriBiziaBideoak">Herribizia</a></li>
+        </ul>
+      </div>
+      <div class="col-sm-4">
+        <h4>{{ _('Contacto') }}</h4>
+        <ul>
+          <li>{{ _('Ayuntamiento de Errenteria') }}<br>Herriko Plaza z/g <br>20100 Errenteria, Gipuzkoa</li>
+          {% if LANGUAGE_CODE == 'eu' %}
+          <li><a href="/harremanetarako">Harremanetarako</a></li>
+          {% else %}
+          <li><a href="/es/contacto">Contacto</a></li>
+          {% endif %}
+          <li><a href="tel:943449600">943 449 600 / 010</a></li>
+          <li><a href="mailto:zu@errenteria.eus">zu@errenteria.eus</a></li>
+        </ul>
+      </div>
+    </div>
+  </div>
+  <div class="container footer-logos">
+    <a href="{% if LANGUAGE_CODE == 'eu' %}{{ main_entity_web_url }}{% else %}{{ main_entity_web_url | replace('/eu/', '/es/') }}{% endif %}" title="_('Gobierno de Aragón')" target="_blank"><img src="http://herribizia.errenteria.eus/app/themes/canvas-gazteria/img/footer-errenteria-udala.png"></a>
     <p class="credit-aragon">
       <span>{{ _('Un proyecto basado en el código de') }} </span>
       <a href="http://opendata.aragon.es" class="link-aragon" target="_blank">Open Data Aragón </a>
@@ -7,10 +59,11 @@
   </div>
   <div class="container">
     <ul class="footer-menu">
-      <!-- Link a la Web del Ayuntamiento -->
+      <!-- Link a la Web del Ayuntamiento --
       <li>
         <a href="{% if LANGUAGE_CODE == 'eu' %}{{ main_entity_web_url }}{% else %}{{ main_entity_web_url | replace('/eu/', '/es/') }}{% endif %}" target="_blank">{{ _('Gobierno de Aragón') }}</a>
       </li>
+      -->
       <!-- Link al Aviso Legal del Ayuntamiento -->
       {% if main_entity_legal_url %}
       <li>

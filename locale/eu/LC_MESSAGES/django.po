@@ -157,11 +157,33 @@ msgstr "Bai, 5m-ren"
 msgid "Un proyecto basado en el código de"
 msgstr "Oinarri-kodea:"
 
+#: templates/shared/footer.html:
 msgid "Empresa desarrolladora"
 msgstr "Enpresa egilea"
 
+#: templates/shared/footer.html:
 msgid "Nombre: CIVIO\nWeb: www.civio.es\nTeléfono: 911 72 79 72"
 msgstr "Izena: CIVIO\nWeb: www.civio.es\nTelefonoa: 911 72 79 72"
+
+#: templates/shared/footer.html:
+msgid "Comunicación municipal"
+msgstr "Udal  komunikazioa"
+
+#: templates/shared/footer.html:
+msgid "Redes Sociales"
+msgstr "Sare sozialak"
+
+#: templates/shared/footer.html:
+msgid "Ayuntamiento"
+msgstr "Udala"
+
+#: templates/shared/footer.html:
+msgid "Ayuntamiento de Errenteria"
+msgstr "Errenteriako Udala"
+
+#: templates/shared/footer.html:
+msgid "Contacto"
+msgstr "Harremanetarako"
 
 #: templates/welcome/index_options.html:8
 msgid "La visión global"

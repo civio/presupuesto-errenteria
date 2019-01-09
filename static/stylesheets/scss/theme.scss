@@ -29,7 +29,13 @@ h1, h2, h3, h4, h5, h6,
   color: white;
 }
 
+.home-content .options {
+  background: none;
+  padding: 0 0 20px;
+}
+
 .home-content .options .option>div {
+  background: mix($brand-primary, white, 6%);
 
   .icon {
     color: $brand-secondary;
@@ -45,6 +51,41 @@ h1, h2, h3, h4, h5, h6,
 .page-title {
   font-size: 2em;
   font-weight: normal;
+}
+
+.main-footer {
+  border-top: 6px $brand-primary solid;
+  text-align: center;
+
+  .credit-aragon {
+    margin: 30px auto;
+    font-weight: normal;
+  }
+
+  .footer-menu li {
+    float: none !important;
+    display: inline-block;
+  }
+}
+
+.footer-custom {
+  text-align: left;
+
+  ul{
+    padding-left: 15px;
+  }
+  li {
+    list-style: none;
+    font-size: 1.5rem;
+    margin: 5px 0;
+  }
+  a {
+    color: $footer-color;
+  }
+}
+
+.footer-logos {
+  margin-top: 20px;
 }
 
 .tax-receipt-content #tax-amount {
