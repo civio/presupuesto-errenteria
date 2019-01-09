@@ -8,17 +8,3 @@
   border: none;
   background: $brand-secondary;
 }
-
-.main-entity-logo{
-  margin: $grid-gutter-width auto;
-
-  a{
-    display: block;
-    width: $main-entity-logo-width;
-    height: $main-entity-logo-height;
-    margin: -10px;
-    overflow: hidden;
-    text-indent: -9999px;
-    background: url(../assets/logo.png) no-repeat center center transparent;
-  }
-}

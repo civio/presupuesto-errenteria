@@ -48,8 +48,8 @@ $container-large-desktop:  (1050px + $grid-gutter-width);
 // Main Entity Logo
 // -------------
 
-$main-entity-logo-width:   131px;
-$main-entity-logo-height:  118px;
+$main-entity-logo-width:   329px;
+$main-entity-logo-height:  63px;
 
 
 // Navbar
@@ -58,7 +58,7 @@ $main-entity-logo-height:  118px;
 $navbar-border-radius: 0;
 
 // Point at which the navbar becomes uncollapsed
-// $grid-float-breakpoint: 992px;  // $screen-md
+$grid-float-breakpoint: 992px;  // $screen-md
 
 $dvmi-menu-length: 4;  // Number of items in main menu
 
