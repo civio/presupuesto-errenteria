@@ -1,7 +1,50 @@
 @import "theme-variables";
 
-.home-content .options .option>div .icon {
-  color: $brand-secondary;
+@font-face {
+    font-family: Fontin Sans;
+    src: url("../assets/fonts/FontinSans.otf");
+    src: url("../assets/fonts/FontinSans.ttf");
+}
+@font-face {
+    font-family: Fontin Sans;
+    font-weight: bold;
+    src: url("../assets/fonts/FontinSansB.otf");
+}
+
+h1, h2, h3, h4, h5, h6, 
+.h1, .h2, .h3, .h4, .h5, .h6,
+.navbar-default .navbar-nav {
+  font-family: "Fontin Sans", "Source Sans Pro", Helvetica, Arial, sans-serif;
+  letter-spacing: -0.02em;
+}
+
+.navbar-brand {
+  font-size: 2em !important;
+  text-transform: uppercase;
+}
+
+.navbar-default .navbar-nav>li>a {
+  font-size: 1.5rem;
+  line-height: 23px;
+  color: white;
+}
+
+.home-content .options .option>div {
+
+  .icon {
+    color: $brand-secondary;
+  }
+
+  h3 {
+    font-size: 1.75em;
+    margin: 20px 0 15px;
+    text-transform: uppercase;
+  }
+}
+
+.page-title {
+  font-size: 2em;
+  font-weight: normal;
 }
 
 .tax-receipt-content #tax-amount {
