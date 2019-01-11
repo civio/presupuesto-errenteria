@@ -28,11 +28,11 @@
       <div class="col-sm-4">
         <h4>{{ _('Redes Sociales') }}</h4>
         <ul>
-          <li><a href="https://twitter.com/errenteriaudala">{{ _('Ayuntamiento') }}</a></li>
-          <li><a href="https://twitter.com/HerriBizia">Herribizia</a></li>
-          <li><a href="https://www.facebook.com/herribizia/">Herribizia</a></li>
-          <li><a href="https://www.flickr.com/photos/herribizia/albums">Herribizia</a></li>
-          <li><a href="https://www.youtube.com/user/HerriBiziaBideoak">Herribizia</a></li>
+          <li><a href="https://twitter.com/errenteriaudala"><i class="fab fa-twitter-square"></i> {{ _('Ayuntamiento') }}</a></li>
+          <li><a href="https://twitter.com/HerriBizia"><i class="fab fa-twitter-square"></i> Herribizia</a></li>
+          <li><a href="https://www.facebook.com/herribizia/"><i class="fab fa-facebook-square"></i> Herribizia</a></li>
+          <li><a href="https://www.flickr.com/photos/herribizia/albums"><i class="fab fa-flickr"></i> Herribizia</a></li>
+          <li><a href="https://www.youtube.com/user/HerriBiziaBideoak"><i class="fab fa-youtube-square"></i> Herribizia</a></li>
         </ul>
       </div>
       <div class="col-sm-4">
@@ -40,22 +40,18 @@
         <ul>
           <li>{{ _('Ayuntamiento de Errenteria') }}<br>Herriko Plaza z/g <br>20100 Errenteria, Gipuzkoa</li>
           {% if LANGUAGE_CODE == 'eu' %}
-          <li><a href="/harremanetarako">Harremanetarako</a></li>
+          <li><a href="/harremanetarako"><i class="fas fa-envelope-square"></i> Harremanetarako</a></li>
           {% else %}
-          <li><a href="/es/contacto">Contacto</a></li>
+          <li><a href="/es/contacto"><i class="fas fa-envelope-square"></i>Contacto</a></li>
           {% endif %}
-          <li><a href="tel:943449600">943 449 600 / 010</a></li>
-          <li><a href="mailto:zu@errenteria.eus">zu@errenteria.eus</a></li>
+          <li><a href="tel:943449600"><i class="fas fa-phone-square"></i> 943 449 600 / 010</a></li>
+          <li><a href="mailto:zu@errenteria.eus"><i class="fas fa-envelope-square"></i> zu@errenteria.eus</a></li>
         </ul>
       </div>
     </div>
   </div>
   <div class="container footer-logos">
     <a href="{% if LANGUAGE_CODE == 'eu' %}{{ main_entity_web_url }}{% else %}{{ main_entity_web_url | replace('/eu/', '/es/') }}{% endif %}" title="_('Gobierno de Aragón')" target="_blank"><img src="http://herribizia.errenteria.eus/app/themes/canvas-gazteria/img/footer-errenteria-udala.png"></a>
-    <p class="credit-aragon">
-      <span>{{ _('Un proyecto basado en el código de') }} </span>
-      <a href="http://opendata.aragon.es" class="link-aragon" target="_blank">Open Data Aragón </a>
-    </p>
   </div>
   <div class="container">
     <ul class="footer-menu">
@@ -78,6 +74,10 @@
       {% endif %}
       <li>
         <a title="{{ _('Nombre: CIVIO\nWeb: www.civio.es\nTeléfono: 911 72 79 72') }}" style="cursor: pointer;">{{ _('Empresa desarrolladora') }}</a>
+      </li>
+      <li class="credit-aragon">
+        <span>{{ _('Un proyecto basado en el código de') }} </span>
+        <a href="http://opendata.aragon.es" class="link-aragon" target="_blank">Open Data Aragón </a>
       </li>
     </ul>
   </div>

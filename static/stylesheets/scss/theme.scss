@@ -1,5 +1,7 @@
 @import "theme-variables";
 
+@import url("https://use.fontawesome.com/releases/v5.6.3/css/all.css");
+
 @font-face {
     font-family: Fontin Sans;
     src: url("../assets/fonts/FontinSans.otf");
@@ -57,13 +59,24 @@ h1, h2, h3, h4, h5, h6,
   border-top: 6px $brand-primary solid;
   text-align: center;
 
+  .footer-menu li {
+    float: none !important;
+  }
+
   .credit-aragon {
-    margin: 30px auto;
     font-weight: normal;
   }
 
-  .footer-menu li {
-    float: none !important;
+  .fab  {
+    padding-right: 2px;
+  }
+  .fas {
+    padding-right: 4px;
+  }
+}
+
+@media (min-width: $screen-sm-min) {
+  .main-footer .footer-menu li {
     display: inline-block;
   }
 }
@@ -85,7 +98,7 @@ h1, h2, h3, h4, h5, h6,
 }
 
 .footer-logos {
-  margin-top: 20px;
+  margin: 20px auto 30px;
 }
 
 .tax-receipt-content #tax-amount {
