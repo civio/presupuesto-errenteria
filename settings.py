@@ -99,7 +99,7 @@ FACEBOOK_ID = '2218293895093287'
 ANALYTICS_ID = 'UA-28946840-48'
 
 # Setup Data Source Budget link
-DATA_SOURCE_BUDGET = 'http://errenteria.eus/eu/html/3/7379.shtml'
+DATA_SOURCE_BUDGET = 'https://errenteria.eus/udala/aurrekontuak'
 
 # Setup Data Source Population link
 DATA_SOURCE_POPULATION = 'http://www.ine.es/jaxiT3/Tabla.htm?t=2873&L=0'
@@ -108,13 +108,13 @@ DATA_SOURCE_POPULATION = 'http://www.ine.es/jaxiT3/Tabla.htm?t=2873&L=0'
 DATA_SOURCE_INFLATION = 'http://www.ine.es/jaxiT3/Tabla.htm?t=22350&L=0'
 
 # Setup Main Entity Web Url
-MAIN_ENTITY_WEB_URL = 'http://errenteria.eus/eu/html/'
+MAIN_ENTITY_WEB_URL = 'https://errenteria.eus'
 
 # Setup Main Entity Legal Url (if empty we hide the link)
-MAIN_ENTITY_LEGAL_URL = 'http://www.errenteria.eus/eu/html/piePagina/avisoLegal.shtml'
+MAIN_ENTITY_LEGAL_URL = 'https://errenteria.eus/lege-oharra'
 
 # Setup Main Entity Legal Url (if empty we hide the link)
-MAIN_ENTITY_PRIVACY_URL = 'http://www.errenteria.eus/eu/html/piePagina/proteccionDatos.shtml'
+MAIN_ENTITY_PRIVACY_URL = 'https://errenteria.eus/pribatutasun-politika'
 
 # External URL for Cookies Policy (if empty we use out template page/cookies.html)
 COOKIES_URL = ''

@@ -23,7 +23,7 @@
 		<!-- Ayuntamiento Logo & Web Link -->
     <!-- Your logo must be located in "theme-folder/static/assets/logo.png" -->
 		<div class="main-entity-logo">
-			<a href="{% if LANGUAGE_CODE == 'eu' %}{{ main_entity_web_url }}{% else %}{{ main_entity_web_url | replace('/eu/', '/es/') }}{% endif %}" target="_blank">{{ _('Gobierno de Aragón') }}</a>
+			<a href="{% if LANGUAGE_CODE == 'eu' %}{{ main_entity_web_url }}{% else %}{{ main_entity_web_url + '/es/' }}{% endif %}" target="_blank">{{ _('Gobierno de Aragón') }}</a>
 		</div>
 
 		<!-- DVMI Title & Home Link -->

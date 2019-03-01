@@ -8,7 +8,7 @@
           <li><a href="http://gardentasuna.errenteria.eus/">Gardentasuna</a></li>
           <li><a href="http://herribizia.errenteria.eus/">Herribizia</a></li>
           <li><a href="http://kultura.errenteria.eus/">Kultura kreaktiboa</a></li>
-          <li><a href="http://ingurumena.errenteria.eus/index.php/eu">Ingurumena</a></li>
+          <li><a href="http://ingurumena.errenteria.eus/eu">Ingurumena</a></li>
           <li><a href="http://gazteria.errenteria.eus">Gazteria</a></li>
           <li><a href="http://kirolak.errenteria.net/eu/html/index.shtml">Kirolak</a></li>
           <li><a href="http://euskaltegia.errenteria.eus/">Udal Euskaltegia</a></li>
@@ -17,7 +17,7 @@
           <li><a href="http://gardentasuna.errenteria.eus/es/">Transparencia</a></li>
           <li><a href="http://herribizia.errenteria.eus/es/">Herribizia</a></li>
           <li><a href="http://kultura.errenteria.eus/es/">Kultura kreaktiboa</a></li>
-          <li><a href="http://ingurumena.errenteria.eus/index.php/es/">Medioambiente</a></li>
+          <li><a href="http://ingurumena.errenteria.eus/es/">Medioambiente</a></li>
           <li><a href="http://gazteria.errenteria.eus/es/">Juventud</a></li>
           <li><a href="http://kirolak.errenteria.net/es/html/">Deportes</a></li>
           <li><a href="http://euskaltegia.errenteria.eus/es/">Udal Euskaltegia</a></li>
@@ -40,9 +40,9 @@
         <ul>
           <li>{{ _('Ayuntamiento de Errenteria') }}<br>Herriko Plaza z/g <br>20100 Errenteria, Gipuzkoa</li>
           {% if LANGUAGE_CODE == 'eu' %}
-          <li><a href="/harremanetarako"><i class="fas fa-envelope-square"></i> Harremanetarako</a></li>
+          <li><a href="{{ main_entity_web_url }}/harremanetarako"><i class="fas fa-envelope-square"></i> Harremanetarako</a></li>
           {% else %}
-          <li><a href="/es/contacto"><i class="fas fa-envelope-square"></i>Contacto</a></li>
+          <li><a href="{{ main_entity_web_url }}/es/contacto"><i class="fas fa-envelope-square"></i>Contacto</a></li>
           {% endif %}
           <li><a href="tel:943449600"><i class="fas fa-phone-square"></i> 943 449 600 / 010</a></li>
           <li><a href="mailto:zu@errenteria.eus"><i class="fas fa-envelope-square"></i> zu@errenteria.eus</a></li>
@@ -51,7 +51,7 @@
     </div>
   </div>
   <div class="container footer-logos">
-    <a href="{% if LANGUAGE_CODE == 'eu' %}{{ main_entity_web_url }}{% else %}{{ main_entity_web_url | replace('/eu/', '/es/') }}{% endif %}" title="_('Gobierno de Aragón')" target="_blank"><img src="http://herribizia.errenteria.eus/app/themes/canvas-gazteria/img/footer-errenteria-udala.png"></a>
+    <a href="{% if LANGUAGE_CODE == 'eu' %}{{ main_entity_web_url }}{% else %}{{ main_entity_web_url + '/es/' }}{% endif %}" title="_('Gobierno de Aragón')" target="_blank"><img src="http://herribizia.errenteria.eus/app/themes/canvas-gazteria/img/footer-errenteria-udala.png"></a>
   </div>
   <div class="container">
     <ul class="footer-menu">
@@ -63,13 +63,13 @@
       <!-- Link al Aviso Legal del Ayuntamiento -->
       {% if main_entity_legal_url %}
       <li>
-        <a href="{% if LANGUAGE_CODE == 'eu' %}{{ main_entity_legal_url }}{% else %}{{ main_entity_legal_url | replace('/eu/', '/es/') }}{% endif %}" target="_blank">{{ _('Aviso Legal') }}</a>
+        <a href="{% if LANGUAGE_CODE == 'eu' %}{{ main_entity_legal_url }}{% else %}{{ main_entity_web_url + '/es/aviso-legal' }}{% endif %}" target="_blank">{{ _('Aviso Legal') }}</a>
       </li>
       {% endif %}
       <!-- Link a la Política de Privacidad del Ayuntamiento -->
       {% if main_entity_privacy_url %}
       <li>
-        <a href="{% if LANGUAGE_CODE == 'eu' %}{{ main_entity_privacy_url }}{% else %}{{ main_entity_privacy_url | replace('/eu/', '/es/') }}{% endif %}" target="_blank">{{ _('Política de Privacidad') }}</a>
+        <a href="{% if LANGUAGE_CODE == 'eu' %}{{ main_entity_privacy_url }}{% else %}{{ main_entity_web_url + '/es/politica-de-privacidad' }}{% endif %}" target="_blank">{{ _('Política de Privacidad') }}</a>
       </li>
       {% endif %}
       <li>
