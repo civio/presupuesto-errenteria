@@ -81,6 +81,9 @@ INCLUDE_FINANCIAL_CHAPTERS_IN_BREAKDOWNS = True
 # Theme Settings
 # ----------------------
 
+# Number of items per terms page. Default: 10
+TERMS_PAGE_LENGTH = 50
+
 # Supported languages. Default: ('es', 'Castellano')
 LANGUAGES = (
   ('eu', 'Euskara'),
