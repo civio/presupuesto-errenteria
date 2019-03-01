@@ -184,3 +184,11 @@ OVERVIEW_EXPENSE_NODES = ['33', '16', '13', '23', '15', '32', '92', '34', '01', 
 
 # How many levels to show in the global institutional treemap? Default: 1.
 # INSTITUTIONAL_MAX_LEVELS = 2
+
+
+# Deployment Settings
+# ----------------------
+
+# Make environment setting available to URL monkey-patch in __init__.py
+if ENV.get('USE_PRODUCTION_URLS') is True:
+    USE_PRODUCTION_URLS = True
