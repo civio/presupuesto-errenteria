@@ -7,15 +7,12 @@
 		{% if LANGUAGES|length > 1 %}
     <div id="menu-lang">
       <ul>
-        {% for language in LANGUAGES %}
-          <li>
-            <form id="form_{{language[0]}}" method="get" action="/i18n/setlang/">
-              <input type="hidden" name="next" value="{{ request.get_full_path()|redirect_url(language[0]) }}" />
-              <input type="hidden" name="language" value="{{ language[0] }}"/>
-              <input type="submit" value="{{ language[0]|safe }}" form="form_{{language[0]}}" {% if language[0].lower() == LANGUAGE_CODE %} class="active"{% endif %}/>
-            </form>
-          </li>
-        {% endfor %}
+        <li>
+          <a href="/aurrekontuadenontzat{{ request.get_full_path() | replace('/es/', '/eu/') }}" {% if 'eu' == LANGUAGE_CODE %} class="active"{% endif %}>eu</a>
+        </li>
+        <li>
+          <a href="/presupuestofacil{{ request.get_full_path() | replace('/eu/', '/es/') }}" {% if 'es' == LANGUAGE_CODE %} class="active"{% endif %}>es</a>
+        </li>
       </ul>
     </div>
     {% endif %}
