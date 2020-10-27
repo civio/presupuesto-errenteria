@@ -4,10 +4,16 @@ from budget_app.loaders import SimpleBudgetLoader
 
 expenses_mapping = {
     'default': {'ic_code': 3, 'fc_code': 4, 'full_ec_code': 0, 'description': 1, 'forecast_amount': 6, 'actual_amount': 7},
+    '2018': {'ic_code': 0, 'fc_code': 1, 'full_ec_code': 2, 'description': 3, 'forecast_amount': 9, 'actual_amount': 10},
+    '2019': {'ic_code': 4, 'fc_code': 6, 'full_ec_code': 3, 'description': 1, 'forecast_amount': 9, 'actual_amount': 10},
+    '2020': {'ic_code': 2, 'fc_code': 6, 'full_ec_code': 4, 'description': 1, 'forecast_amount': 9, 'actual_amount': 10},
 }
 
 income_mapping = {
     'default': {'ic_code': 3, 'full_ec_code': 0, 'description': 1, 'forecast_amount': 6, 'actual_amount': 7},
+    '2018': {'ic_code': 1, 'full_ec_code': 2, 'description': 3, 'forecast_amount': 6, 'actual_amount': 7},
+    '2019': {'ic_code': 3, 'full_ec_code': 4, 'description': 1, 'forecast_amount': 7, 'actual_amount': 8},
+    '2020': {'ic_code': 3, 'full_ec_code': 5, 'description': 1, 'forecast_amount': 8, 'actual_amount': 9},
 }
 
 programme_mapping = {
