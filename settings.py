@@ -90,9 +90,8 @@ LANGUAGES = (
   ('es', 'Castellano'),
 )
 
-# Google Analytics ID. Default: ''
-# In order to get the ID create a Google Analytics Acount in https://analytics.google.com/analytics/web/
-ANALYTICS_ID = 'UA-28946840-48'
+# Plausible data domain. Default: ''
+PLAUSIBLE_DOMAIN = 'gardentasuna.errenteria.eus'
 
 # Setup Data Source Budget link
 DATA_SOURCE_BUDGET = 'https://errenteria.eus/udala/aurrekontuak'
