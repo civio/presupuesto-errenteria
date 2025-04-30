@@ -1,5 +1,5 @@
 # Adapted from https://djangosnippets.org/snippets/1467/
-from django.core import urlresolvers
+from django.urls import reverse
 from django.conf import settings
 
 
@@ -19,4 +19,4 @@ def reverse_decorator(func):
     return inner
 
 
-urlresolvers.reverse = reverse_decorator(urlresolvers.reverse)
+reverse = reverse_decorator(reverse)
