@@ -1,7 +1,8 @@
 # Adapted from https://djangosnippets.org/snippets/1467/
-from django.urls import reverse
+from django.urls import reverse as django_reverse
 from django.conf import settings
 
+import django.urls
 
 def reverse_decorator(func):
     def inner(*args, **kwargs):
@@ -19,4 +20,4 @@ def reverse_decorator(func):
     return inner
 
 
-reverse = reverse_decorator(reverse)
+django.urls.reverse = reverse_decorator(django_reverse)
