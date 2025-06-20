@@ -81,7 +81,9 @@ class ErrenteriaBudgetLoader(SimpleBudgetLoader):
         item_number = full_ec_code[-2:]
 
         # Description
-        description = line[mapper.description].strip()
+        # Note: there were some weird SUB (0x1A) characters in old files (2018-2020), get rid of them,
+        # they break the Excel generation.
+        description = line[mapper.description].strip().replace('\x1a', '')
 
         # Parse amount
         amount = line[mapper.actual_amount if is_actual else mapper.forecast_amount]
