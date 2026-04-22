@@ -12,6 +12,7 @@ expenses_mapping = {
     '2023': {'ic_code': 3, 'fc_code': 8, 'full_ec_code': 4, 'description': 2, 'forecast_amount': 10, 'actual_amount': 12},
     '2024': {'ic_code': 3, 'fc_code': 8, 'full_ec_code': 4, 'description': 2, 'forecast_amount': 10, 'actual_amount': 12},
     '2025': {'ic_code': 3, 'fc_code': 8, 'full_ec_code': 4, 'description': 2, 'forecast_amount': 10, 'actual_amount': 12},
+    '2026': {'ic_code': 3, 'fc_code': 8, 'full_ec_code': 4, 'description': 2, 'forecast_amount': 10, 'actual_amount': 12},
 }
 
 income_mapping = {
@@ -24,6 +25,7 @@ income_mapping = {
     '2023': {'ic_code': 3, 'full_ec_code': 4, 'description': 2, 'forecast_amount': 10, 'actual_amount': 12},
     '2024': {'ic_code': 3, 'full_ec_code': 4, 'description': 2, 'forecast_amount': 10, 'actual_amount': 12},
     '2025': {'ic_code': 3, 'full_ec_code': 4, 'description': 2, 'forecast_amount': 10, 'actual_amount': 12},
+    '2026': {'ic_code': 3, 'full_ec_code': 4, 'description': 2, 'forecast_amount': 10, 'actual_amount': 12},
 }
 
 programme_mapping = {
